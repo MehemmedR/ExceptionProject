@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|c:\\users\\mehemmed\\source\\repos\\exceptionproject\\exceptionproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|solutionrelative:exceptionproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|c:\\users\\mehemmed\\source\\repos\\exceptionproject\\exceptionproject\\meetingschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|solutionrelative:exceptionproject\\meetingschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|c:\\users\\mehemmed\\source\\repos\\exceptionproject\\exceptionproject\\exception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|solutionrelative:exceptionproject\\exception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|c:\\users\\mehemmed\\source\\repos\\exceptionproject\\exceptionproject\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BBF4CA5-36AA-4FC6-93A1-C3CA7E6F3AC5}|ExceptionProject\\ExceptionProject.csproj|solutionrelative:exceptionproject\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeetingSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\MeetingSchedule.cs",
+              "RelativeDocumentMoniker": "ExceptionProject\\MeetingSchedule.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\MeetingSchedule.cs",
+              "RelativeToolTip": "ExceptionProject\\MeetingSchedule.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:44:06.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Exception.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\Exception.cs",
+              "RelativeDocumentMoniker": "ExceptionProject\\Exception.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\Exception.cs",
+              "RelativeToolTip": "ExceptionProject\\Exception.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:43:19.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\Meeting.cs",
+              "RelativeDocumentMoniker": "ExceptionProject\\Meeting.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\Meeting.cs",
+              "RelativeToolTip": "ExceptionProject\\Meeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:42:04.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\Program.cs",
+              "RelativeDocumentMoniker": "ExceptionProject\\Program.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\ExceptionProject\\ExceptionProject\\Program.cs",
+              "RelativeToolTip": "ExceptionProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:41:28.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
